@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examify - NISHAN SESSION | AKU XII Alkyl Halides</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap');
+        
+        body { 
+            font-family: 'Rajdhani', sans-serif; 
+            background-color: #030712; 
+            background-image: 
+                radial-gradient(circle at 50% 0%, #172554 0%, transparent 60%),
+                linear-gradient(rgba(6, 182, 212, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(6, 182, 212, 0.05) 1px, transparent 1px);
+            background-size: 100% 100%, 40px 40px, 40px 40px;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .cyber-font { font-family: 'Orbitron', sans-serif; }
+
+        .watermark {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            font-size: 6rem;
+            font-family: 'Orbitron', sans-serif;
+            color: rgba(6, 182, 212, 0.03);
+            pointer-events: none;
+            white-space: nowrap;
+            z-index: 0;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.5rem;
+        }
+
+        /* Tech Card Styling */
+        .tech-card {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(6, 182, 212, 0.3);
+            box-shadow: 0 0 20px rgba(6, 182, 212, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        .tech-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; height: 1px;
+            background: linear-gradient(90deg, transparent, #06b6d4, transparent);
+        }
+
+        /* Inputs */
+        .tech-input {
+            background: rgba(2, 6, 23, 0.8);
+            border: 1px solid #1e293b;
+            color: #22d3ee;
+            font-family: 'Orbitron', sans-serif;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+        .tech-input:focus {
+            border-color: #06b6d4;
+            box-shadow: 0 0 15px rgba(6, 182, 212, 0.3);
+            outline: none;
+        }
+        .tech-input::placeholder { color: #475569; font-family: 'Rajdhani', sans-serif; letter-spacing: 0; }
+
+        /* Buttons */
+        .tech-btn {
+            background: linear-gradient(135deg, #0891b2 0%, #2563eb 100%);
+            border: 1px solid #22d3ee;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 15px rgba(8, 145, 178, 0.4);
+        }
+        .tech-btn:hover {
+            box-shadow: 0 0 30px rgba(34, 211, 238, 0.6);
+            transform: translateY(-2px);
+        }
+        .tech-btn::after {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%; width: 200%; height: 200%;
+            background: linear-gradient(rgba(255,255,255,0.2), transparent);
+            transform: rotate(45deg) translate(-100%, -100%);
+            transition: transform 0.6s;
+        }
+        .tech-btn:hover::after {
+            transform: rotate(45deg) translate(100%, 100%);
+        }
+
+        /* Radio Options */
+        .tech-option {
+            background: rgba(30, 41, 59, 0.4);
+            border: 1px solid #334155;
+            transition: all 0.2s;
+        }
+        .tech-option:hover {
+            border-color: #06b6d4;
+            background: rgba(6, 182, 212, 0.1);
+        }
+        .tech-option input:checked + span {
+            color: #22d3ee;
+            text-shadow: 0 0 10px rgba(34, 211, 238, 0.5);
+        }
+        .tech-option-selected {
+            background: rgba(6, 182, 212, 0.15) !important;
+            border-color: #06b6d4 !important;
+            box-shadow: 0 0 10px rgba(6, 182, 212, 0.2) inset;
+        }
+
+        /* Animations */
+        .fade-in { animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px) scale(0.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+        
+        .glow-text { text-shadow: 0 0 10px rgba(34, 211, 238, 0.5); }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #020617; }
+        ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #06b6d4; }
+    </style>
+</head>
+<body class="flex flex-col relative">
+
+    <!-- Watermark -->
+    <div class="watermark">Examify - NISHAN 1.0</div>
+
+    <!-- Header -->
+    <header class="border-b border-cyan-900 bg-slate-950/80 backdrop-blur-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div>
+                <h1 class="text-xl md:text-3xl font-bold tracking-wider text-cyan-400 glow-text">
+                    Examify - NISHAN SESSION 
+                </h1>
+                <p class="text-cyan-700 text-xs md:text-sm tracking-[0.2em] uppercase">AKU XII Alkyl Halides Worksheet</p>
+            </div>
+            <div class="hidden md:block">
+                <div class="flex items-center space-x-2">
+                    <div class="h-2 w-2 rounded-full bg-green-500 animate-pulse"></div>
+                    <span class="text-xs text-green-500 font-mono">ONLINE</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12 max-w-4xl flex-grow z-10 relative">
+        
+        <!-- View 1: Registration -->
+        <div id="view-register" class="tech-card rounded-none rounded-br-3xl rounded-tl-3xl p-8 fade-in">
+            <div class="flex items-center justify-between mb-8 border-b border-gray-800 pb-4">
+                <div>
+                    <h2 class="text-3xl text-white mb-1">Student Registration</h2>
+                    <p class="text-cyan-600 font-mono text-sm">Please enter your details to start the quiz.</p>
+                </div>
+                <div class="text-cyan-500 opacity-50">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </div>
+            </div>
+
+            <form id="form-register" class="space-y-6">
+                <div class="group">
+                    <label class="block text-cyan-500 text-xs font-bold mb-2 uppercase tracking-widest">Full Name</label>
+                    <input type="text" id="input-name" required placeholder="Enter your name" class="tech-input w-full px-4 py-4 rounded-sm">
+                </div>
+                <div class="group">
+                    <label class="block text-cyan-500 text-xs font-bold mb-2 uppercase tracking-widest">Email Address</label>
+                    <input type="email" id="input-email" required placeholder="Enter your email" class="tech-input w-full px-4 py-4 rounded-sm">
+                </div>
+                <div class="group">
+                    <label class="block text-cyan-500 text-xs font-bold mb-2 uppercase tracking-widest">WhatsApp Number</label>
+                    <input type="tel" id="input-whatsapp" required placeholder="03001234567" class="tech-input w-full px-4 py-4 rounded-sm">
+                </div>
+                <div class="pt-4">
+                    <button type="submit" class="tech-btn w-full py-5 rounded-sm flex items-center justify-center gap-3 text-lg">
+                        <span>Start Quiz</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- View 2: Quiz -->
+        <div id="view-quiz" class="hidden space-y-6 fade-in">
+            <!-- HUD -->
+            <div class="bg-black/40 border border-cyan-900/50 p-4 rounded-sm flex justify-between items-center sticky top-20 z-20 backdrop-blur-sm shadow-xl">
+                <div class="flex items-center gap-4">
+                    <div class="h-10 w-10 bg-cyan-900/30 rounded flex items-center justify-center border border-cyan-500/30">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" class="text-cyan-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </div>
+                    <div>
+                        <p class="text-[10px] text-cyan-600 uppercase tracking-widest">Student</p>
+                        <p class="font-bold text-white text-lg font-mono tracking-wide" id="display-name">User</p>
+                    </div>
+                </div>
+                <div class="text-right">
+                    <p class="text-[10px] text-cyan-600 uppercase tracking-widest">Progress</p>
+                    <div class="flex items-baseline justify-end gap-1">
+                        <span class="font-bold text-cyan-400 text-2xl font-mono" id="progress-count">0</span>
+                        <span class="text-gray-500 font-mono">/ 30</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="questions-container" class="space-y-8">
+                <!-- Questions injected here -->
+            </div>
+
+            <button onclick="submitQuiz()" class="tech-btn w-full py-5 rounded-sm flex items-center justify-center gap-2 text-lg border-green-500 shadow-green-900/20" style="background: linear-gradient(135deg, #059669 0%, #10b981 100%);">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                Submit Quiz
+            </button>
+        </div>
+
+        <!-- View 3: Result -->
+        <div id="view-result" class="hidden space-y-8 fade-in">
+            <div class="tech-card rounded-none p-0 overflow-hidden border-cyan-500 border-2">
+                <div id="result-header" class="bg-gradient-to-r from-blue-900 to-slate-900 p-10 text-center relative overflow-hidden">
+                    <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9InJnYmEoMjU1LDI1NSwyNTUsMC4wNSkiLz48L3N2Zz4=')] opacity-20"></div>
+                    
+                    <div class="relative z-10">
+                        <div class="inline-block p-4 rounded-full border-2 border-white/20 mb-6 bg-white/5 backdrop-blur-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" class="text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                        </div>
+                        <h2 class="text-3xl md:text-4xl font-black text-white mb-2 tracking-tight">Quiz Completed!</h2>
+                        <p class="text-xl text-cyan-300 font-mono" id="result-message">Well done!</p>
+                    </div>
+                </div>
+                
+                <div class="p-8 text-center bg-black/50">
+                    <div class="grid grid-cols-2 gap-4 mb-8 max-w-lg mx-auto border border-gray-800 p-4 rounded bg-gray-900/50">
+                        <div class="text-center">
+                            <p class="text-xs text-gray-500 uppercase">Your Score</p>
+                            <p class="text-3xl font-bold font-mono text-cyan-400 glow-text" id="score-display">0</p>
+                        </div>
+                        <div class="text-center border-l border-gray-800">
+                            <p class="text-xs text-gray-500 uppercase">Total Marks</p>
+                            <p class="text-3xl font-mono text-white">30</p>
+                        </div>
+                    </div>
+                    
+                    <button onclick="sendToWhatsApp()" class="tech-btn w-full py-5 rounded flex items-center justify-center gap-3 text-lg border-green-500 animate-pulse hover:animate-none">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                        Send Result on WhatsApp
+                    </button>
+                    <p class="text-[10px] text-gray-600 mt-3 font-mono">This will open WhatsApp to send your score to Admin.</p>
+                </div>
+            </div>
+
+            <!-- Answer Key -->
+            <div class="tech-card p-6 rounded-sm">
+                <h3 class="text-xl font-bold mb-6 text-white border-b border-gray-700 pb-4 flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" class="text-cyan-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                    Detailed Answer Key
+                </h3>
+                <div id="review-container" class="space-y-4">
+                    <!-- Review items -->
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="border-t border-gray-900 bg-black py-8 mt-12 text-center z-10 relative">
+        <p class="text-gray-600 font-mono text-xs">© 2026 Examify - NISHAN SESSION. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Data: 30 MCQs for Alkyl Halides
+        const questions = [
+            { id: 1, question: "What is the IUPAC name for the compound with the trivial name \"Isobutyl chloride\"?", options: ["1-Chloro-2-methylpropane", "2-Chloro-2-methylpropane", "2-Chlorobutane", "1-Chlorobutane"], answer: "1-Chloro-2-methylpropane" },
+            { id: 2, question: "Which of the following represents the structure of 2-bromo-2-methylpropane?", options: ["(CH₃)₂CH-CH₂Br", "(CH₃)₃C-Br", "CH₃-CH(Br)-CH₂-CH₃", "CH₃-CH₂-CH₂-CH₂Br"], answer: "(CH₃)₃C-Br" },
+            { id: 3, question: "The compound CHCl₃ is trivially known as:", options: ["Carbon tetrachloride", "Chloroform", "Methylene chloride", "Freon"], answer: "Chloroform" },
+            { id: 4, question: "Which of the following is a vicinal dihalide?", options: ["1,1-Dichloroethane", "1,2-Dichloroethane", "2,2-Dichloropropane", "1,3-Dichloropropane"], answer: "1,2-Dichloroethane" },
+            { id: 5, question: "The IUPAC name for the structure CH₃-CH=CH-Cl is:", options: ["1-Chloropropene", "3-Chloropropene", "Allyl chloride", "Vinyl chloride"], answer: "1-Chloropropene" },
+            { id: 6, question: "Which alkyl halide has the highest boiling point?", options: ["CH₃F", "CH₃Cl", "CH₃Br", "CH₃I"], answer: "CH₃I" },
+            { id: 7, question: "The reactivity of alkyl halides in nucleophilic substitution reactions follows the order:", options: ["R-F > R-Cl > R-Br > R-I", "R-I > R-Br > R-Cl > R-F", "R-Cl > R-F > R-Br > R-I", "R-I > R-F > R-Br > R-Cl"], answer: "R-I > R-Br > R-Cl > R-F" },
+            { id: 8, question: "The high reactivity of alkyl iodides compared to alkyl fluorides is primarily due to:", options: ["High electronegativity of Iodine", "Strong C-I bond energy", "Weak C-I bond energy", "Small size of Iodine atom"], answer: "Weak C-I bond energy" },
+            { id: 9, question: "Which of the following bonds has the highest bond energy?", options: ["C-F", "C-Cl", "C-Br", "C-I"], answer: "C-F" },
+            { id: 10, question: "Alkyl halides are generally insoluble in water because:", options: ["They are non-polar", "They cannot form hydrogen bonds with water", "They are ionic in nature", "They are lighter than water"], answer: "They cannot form hydrogen bonds with water" },
+            { id: 11, question: "Which reagent reacts with alcohols to produce alkyl halides along with SO₂ and HCl as gaseous by-products?", options: ["PCl₃", "PCl₅", "SOCl₂ (Thionyl chloride)", "NaCl"], answer: "SOCl₂ (Thionyl chloride)" },
+            { id: 12, question: "The reaction of Ethanol with PCl₅ produces:", options: ["C₂H₅Cl + POCl₃ + HCl", "C₂H₅Cl + H₃PO₃", "C₂H₅Cl + SO₂", "C₂H₅Cl + Cl₂"], answer: "C₂H₅Cl + POCl₃ + HCl" },
+            { id: 13, question: "In the preparation of alkyl chlorides using HCl, which catalyst is often used (Lucas Reagent component)?", options: ["Anhydrous AlCl₃", "Anhydrous ZnCl₂", "FeBr₃", "Concentrated H₂SO₄"], answer: "Anhydrous ZnCl₂" },
+            { id: 14, question: "What are the products when Methanol reacts with PCl₃?", options: ["CH₃Cl + HCl", "CH₃Cl + POCl₃", "CH₃Cl + H₃PO₃", "CH₃Cl + H₃PO₄"], answer: "CH₃Cl + H₃PO₃" },
+            { id: 15, question: "Which method is NOT suitable for preparing Aryl halides (like Chlorobenzene) directly from Phenol?", options: ["Reaction with SOCl₂", "Reaction with HX", "Reaction with PCl₅", "All of the above (Phenol C-O bond is difficult to break)"], answer: "All of the above (Phenol C-O bond is difficult to break)" },
+            { id: 16, question: "The SN2 mechanism is characterized by:", options: ["Formation of a carbocation intermediate", "Two-step reaction", "Inversion of configuration", "First-order kinetics"], answer: "Inversion of configuration" },
+            { id: 17, question: "Which substrate is most reactive towards SN1 reaction?", options: ["Methyl chloride", "Ethyl chloride", "Isopropyl chloride", "Tert-butyl chloride"], answer: "Tert-butyl chloride" },
+            { id: 18, question: "In an SN1 reaction, the rate-determining step involves:", options: ["Attack of the nucleophile", "Departure of the leaving group and formation of carbocation", "Formation of a transition state with pentavalent carbon", "Proton transfer"], answer: "Departure of the leaving group and formation of carbocation" },
+            { id: 19, question: "For an SN2 reaction, the rate of reaction depends on the concentration of:", options: ["Substrate only", "Nucleophile only", "Both substrate and nucleophile", "Solvent only"], answer: "Both substrate and nucleophile" },
+            { id: 20, question: "Which solvent best favors an SN1 mechanism?", options: ["Non-polar solvents (e.g., CCl₄)", "Polar aprotic solvents (e.g., Acetone)", "Polar protic solvents (e.g., Water, Alcohol)", "Gaseous phase"], answer: "Polar protic solvents (e.g., Water, Alcohol)" },
+            { id: 21, question: "The hybridization of the carbon atom in the transition state of an SN2 mechanism is:", options: ["sp³", "sp²", "sp", "dsp²"], answer: "sp²" },
+            { id: 22, question: "Complete racemization (formation of a racemic mixture) is a characteristic feature of ideal:", options: ["SN2 reactions", "SN1 reactions", "E1 reactions", "E2 reactions"], answer: "SN1 reactions" },
+            { id: 23, question: "Which alkyl halide will react fastest in an SN2 reaction?", options: ["1-Chlorobutane", "2-Chlorobutane", "2-Chloro-2-methylpropane", "1-Chloro-2,2-dimethylpropane"], answer: "1-Chlorobutane" },
+            { id: 24, question: "Which of the following carbocations is the most stable?", options: ["Methyl carbocation (⁺CH₃)", "Primary carbocation (R-CH₂⁺)", "Secondary carbocation (R₂CH⁺)", "Tertiary carbocation (R₃C⁺)"], answer: "Tertiary carbocation (R₃C⁺)" },
+            { id: 25, question: "The stability of alkyl carbocations is primarily explained by:", options: ["Electromeric effect", "Inductive effect (+I) and Hyperconjugation", "Resonance effect (-R)", "Steric hindrance"], answer: "Inductive effect (+I) and Hyperconjugation" },
+            { id: 26, question: "In the SN1 mechanism, the intermediate species formed is:", options: ["A carbanion", "A free radical", "A carbocation", "A transition state only"], answer: "A carbocation" },
+            { id: 27, question: "Arrange the following in increasing order of stability: (CH₃)₃C⁺, CH₃⁺, (CH₃)₂CH⁺, CH₃CH₂⁺.", options: ["CH₃⁺ < CH₃CH₂⁺ < (CH₃)₂CH⁺ < (CH₃)₃C⁺", "(CH₃)₃C⁺ < (CH₃)₂CH⁺ < CH₃CH₂⁺ < CH₃⁺", "CH₃CH₂⁺ < CH₃⁺ < (CH₃)₂CH⁺ < (CH₃)₃C⁺", "(CH₃)₂CH⁺ < CH₃⁺ < CH₃CH₂⁺ < (CH₃)₃C⁺"], answer: "CH₃⁺ < CH₃CH₂⁺ < (CH₃)₂CH⁺ < (CH₃)₃C⁺" },
+            { id: 28, question: "Which factor destabilizes a carbocation?", options: ["Electron-donating groups", "Electron-withdrawing groups", "Resonance with a double bond", "Hyperconjugation"], answer: "Electron-withdrawing groups" },
+            { id: 29, question: "Why is the tert-butyl cation more stable than the methyl cation?", options: ["The methyl group is electron-withdrawing", "The alkyl groups donate electron density to the positive center", "The tert-butyl cation is planar", "Steric hindrance protects the positive charge"], answer: "The alkyl groups donate electron density to the positive center" },
+            { id: 30, question: "The geometry of a carbocation is:", options: ["Tetrahedral", "Trigonal planar", "Pyramidal", "Linear"], answer: "Trigonal planar" }
+        ];
+
+        // State Variables
+        let userDetails = { name: '', email: '', whatsapp: '' };
+        let userAnswers = {};
+        let finalScore = 0;
+
+        // View Switching
+        function showView(viewId) {
+            ['view-register', 'view-quiz', 'view-result'].forEach(id => {
+                document.getElementById(id).classList.add('hidden');
+            });
+            document.getElementById(viewId).classList.remove('hidden');
+            window.scrollTo(0, 0);
+        }
+
+        // 1. Handle Registration
+        document.getElementById('form-register').addEventListener('submit', function(e) {
+            e.preventDefault();
+            userDetails.name = document.getElementById('input-name').value;
+            userDetails.email = document.getElementById('input-email').value;
+            userDetails.whatsapp = document.getElementById('input-whatsapp').value;
+
+            document.getElementById('display-name').textContent = userDetails.name.toUpperCase();
+            
+            renderQuestions();
+            showView('view-quiz');
+        });
+
+        // 2. Render Questions
+        function renderQuestions() {
+            const container = document.getElementById('questions-container');
+            container.innerHTML = '';
+
+            questions.forEach(q => {
+                const questionDiv = document.createElement('div');
+                questionDiv.className = "tech-card p-6 rounded-sm hover:border-cyan-500 transition-all duration-300";
+                questionDiv.innerHTML = `
+                    <h3 class="text-lg md:text-xl font-semibold text-white mb-6 leading-relaxed">
+                        <span class="text-cyan-400 font-mono text-sm mr-2 border border-cyan-500/30 px-2 py-1 rounded bg-cyan-500/10">${q.id}.</span> ${q.question}
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 options-group" id="q-${q.id}">
+                        ${q.options.map(option => `
+                            <label class="tech-option flex items-center p-4 rounded cursor-pointer relative overflow-hidden group">
+                                <input type="radio" name="question-${q.id}" value="${option}" onchange="selectOption(${q.id}, '${option.replace(/'/g, "\\'")}')" class="w-5 h-5 accent-cyan-400 opacity-0 absolute">
+                                <div class="w-5 h-5 border border-cyan-500 rounded-full flex items-center justify-center mr-3 group-hover:scale-110 transition-transform">
+                                    <div class="w-3 h-3 bg-cyan-400 rounded-full opacity-0 transition-opacity" data-radio-dot></div>
+                                </div>
+                                <span class="text-gray-300 group-hover:text-white transition-colors text-sm md:text-base font-medium">${option}</span>
+                            </label>
+                        `).join('')}
+                    </div>
+                `;
+                container.appendChild(questionDiv);
+            });
+        }
+
+        // 3. Handle Option Selection
+        window.selectOption = function(id, option) {
+            userAnswers[id] = option;
+            document.getElementById('progress-count').textContent = Object.keys(userAnswers).length.toString().padStart(2, '0');
+            
+            // UI Logic for Tech Theme Selection
+            const container = document.getElementById(`q-${id}`);
+            const labels = container.querySelectorAll('label');
+            labels.forEach(label => {
+                const radio = label.querySelector('input');
+                const dot = label.querySelector('[data-radio-dot]');
+                
+                if (radio.value === option) {
+                    label.classList.add('tech-option-selected');
+                    dot.classList.remove('opacity-0');
+                    label.classList.remove('bg-transparent');
+                } else {
+                    label.classList.remove('tech-option-selected');
+                    dot.classList.add('opacity-0');
+                }
+            });
+        };
+
+        // 4. Submit Quiz
+        window.submitQuiz = function() {
+            if (Object.keys(userAnswers).length < questions.length) {
+                if (!confirm("You have not answered all questions. Do you really want to submit?")) return;
+            }
+
+            finalScore = 0;
+            questions.forEach(q => {
+                if (userAnswers[q.id] === q.answer) {
+                    finalScore++;
+                }
+            });
+
+            document.getElementById('score-display').textContent = finalScore.toString().padStart(2, '0');
+            
+            // Result Message Styling
+            const resultMessage = document.getElementById('result-message');
+            if (finalScore >= 15) { // 50% passing criteria
+                resultMessage.textContent = "Great job! You passed.";
+                resultMessage.className = "text-xl text-green-400 font-mono";
+            } else {
+                resultMessage.textContent = "You need more practice.";
+                resultMessage.className = "text-xl text-red-400 font-mono";
+            }
+
+            renderReview();
+            showView('view-result');
+        };
+
+        // 5. Render Review
+        function renderReview() {
+            const container = document.getElementById('review-container');
+            container.innerHTML = '';
+
+            questions.forEach(q => {
+                const selected = userAnswers[q.id];
+                const isCorrect = selected === q.answer;
+                
+                const item = document.createElement('div');
+                item.className = `p-4 rounded border-l-4 ${isCorrect ? 'bg-green-900/10 border-green-500' : 'bg-red-900/10 border-red-500'} mb-3`;
+                item.innerHTML = `
+                    <div class="flex gap-4">
+                        <div class="mt-1 font-bold font-mono text-lg ${isCorrect ? 'text-green-500' : 'text-red-500'}">
+                            ${isCorrect ? '✓' : '✕'}
+                        </div>
+                        <div class="flex-1">
+                            <p class="font-medium text-gray-200 mb-2 text-sm">
+                                <span class="text-cyan-600 font-mono mr-1">${q.id}.</span> ${q.question}
+                            </p>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs md:text-sm font-mono">
+                                <p class="${isCorrect ? 'text-green-400' : 'text-red-400'}">
+                                    Your Answer: ${selected || 'Not Answered'}
+                                </p>
+                                ${!isCorrect ? `<p class="text-green-500">Correct Answer: ${q.answer}</p>` : ''}
+                            </div>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(item);
+            });
+        }
+
+        // 6. WhatsApp Logic
+        window.sendToWhatsApp = function() {
+            const adminNumber = "923108447871"; 
+            const message = `*Examify - JUNNON SESSION Result*%0A%0A` +
+                            `*Student Name:* ${userDetails.name}%0A` +
+                            `*Email:* ${userDetails.email}%0A` +
+                            `*WhatsApp:* ${userDetails.whatsapp}%0A%0A` +
+                            `*Score Obtained:* ${finalScore} / 30%0A%0A` +
+                            `*Topic:* AKU XII Alkyl Halides`;
+            
+            const url = `https://wa.me/${adminNumber}?text=${message}`;
+            window.open(url, '_blank');
+        };
+
+    </script>
+</body>
+</html>
